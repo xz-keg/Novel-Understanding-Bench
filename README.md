@@ -44,6 +44,10 @@ GPT 6.2 Astra(opencode omo slim): 2
 
 GPT 6.2 Sol(codex): 1
 
+Ergo 1.0(droid): 0
+
+Step 5 (opencode omo slim): 0
+
 Ernie 5.5 Flash(deepseek harness): 0
 
 Qwen 4 Max(deepseek harness): 0
