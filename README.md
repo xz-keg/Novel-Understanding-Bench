@@ -16,7 +16,7 @@ Highest reasoning effort is enabled.
 
 # Latest Season: Season 3: 15 problems. Website: [https://novel-understanding.top] 
 
-GPT 6 Astra Pro(chatgpt): 3
+GPT 6 Pro(chatgpt): 3
 
 GPT 6 Astra(codex): 2
 
@@ -45,6 +45,8 @@ GPT 6.1 Sol(codex): 1
 GPT 6.2 Astra(opencode omo slim): 2
 
 GPT 6.2 Sol(codex): 1
+
+Minimax M4(opencode omo slim): 0
 
 Ergo 1.0(droid): 0
 
