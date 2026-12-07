@@ -70,4 +70,6 @@ SWE-2(devin): 0
 
 SWE-2.1(devin): 0
 
+SubQ Savant 1.4: 0
+
 Test are done on multiple harnesses and report the best harness for each model.(If there are more than one, we randomly select one of them. )
