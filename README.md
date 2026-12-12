@@ -16,6 +16,8 @@ Highest reasoning effort is enabled.
 
 # Latest Season: Season 3: 15 problems. Website: [https://novel-understanding.top] 
 
+GPT 6.3 Astra(opencode omo slim): 5
+
 GPT 6 Pro(chatgpt): 3
 
 GPT 6 Astra(codex): 2
@@ -69,5 +71,8 @@ GLM 5.4(zcode): 0
 SWE-2(devin): 0
 
 SWE-2.1(devin): 0
+
+SubQ Savant 1.4(opencode omo slim): 0
+
 
 Test are done on multiple harnesses and report the best harness for each model.(If there are more than one, we randomly select one of them. )
