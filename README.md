@@ -64,6 +64,8 @@ Grok 4.7(deepseek harness): 0
 
 Deepseek V4.1 Flash 1017(deepseek harness): 0
 
+Deepseek V4.1 Flash 1214(deepseek harness): 0
+
 GLM 5.3(zcode): 0
 
 GLM 5.4(zcode): 0
