@@ -76,5 +76,7 @@ SWE-2.1(devin): 0
 
 SubQ Savant 1.4(opencode omo slim): 0
 
+Doubao 2.2 Turbo(Doubao Work): 0
+
 
 Test are done on multiple harnesses and report the best harness for each model.(If there are more than one, we randomly select one of them. )
